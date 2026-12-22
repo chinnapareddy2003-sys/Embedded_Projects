@@ -41,7 +41,6 @@ flowchart TD
     H["Risk Detection"]
 
     I["LED Indicators"]
-    J["Buzzer"]
     K["UART0 Serial Monitor"]
 
     A --> E
@@ -55,7 +54,6 @@ flowchart TD
     E --> H
 
     H --> I
-    H --> J
     E --> K
 ```
 
