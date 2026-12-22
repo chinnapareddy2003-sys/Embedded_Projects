@@ -4,7 +4,7 @@
 
 The **Smart Industrial Risk Detection and Emergency Alert System** is an embedded systems project developed using the LPC2129 ARM7 microcontroller.
 
-The system monitors industrial safety conditions using four sensors: temperature, gas, flame, and vibration sensors. It detects abnormal conditions and activates LEDs and a buzzer to provide emergency alerts.
+The system monitors industrial safety conditions using four sensors: temperature, gas, flame, and vibration sensors. It detects abnormal conditions and activates LEDs to provide emergency alerts.
 
 ## 2. Hardware Components
 
@@ -14,7 +14,6 @@ The system monitors industrial safety conditions using four sensors: temperature
 - Flame Sensor (Digital)
 - Vibration Sensor (Digital)
 - LEDs
-- Buzzer
 
 ## 3. Pin Configuration
 
@@ -65,7 +64,7 @@ flowchart TD
 4. The temperature is compared with the predefined threshold of 40°C.
 5. The gas sensor reading is checked against its configured threshold.
 6. Flame and vibration conditions are monitored through digital inputs.
-7. When an abnormal condition is detected, the corresponding LED and buzzer are activated.
+7. When an abnormal condition is detected, the corresponding LED are activated.
 8. UART0 displays sensor readings and alert status on the serial terminal.
 
 ## 6. Key Features
@@ -75,7 +74,7 @@ flowchart TD
 - Digital sensor monitoring using GPIO.
 - 30-sample temperature averaging.
 - Temperature threshold-based detection (40°C).
-- Emergency alerts using LEDs and buzzer.
+- Emergency alerts using LEDs .
 - UART0 serial communication for displaying sensor information.
 - Timer interrupt-based monitoring.
 
